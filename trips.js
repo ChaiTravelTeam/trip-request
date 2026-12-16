@@ -51,7 +51,7 @@ function renderForm(d, st) {
   app.innerHTML = `
   <div class="intro">
     <p class="kicker">${d.label ? esc(d.label) : 'Your next trip'}</p>
-    <h1>${d.first_name ? `${esc(d.first_name)}, tell` : 'Tell'} us about the trip you have in mind</h1>
+    <h1>${d.first_name ? `${esc(d.first_name)}, tell` : 'Tell'} us about the trip.</h1>
     <p>${understood ? 'Thank you. Please check what we understood, then answer the few questions that are left.' : `Answer what you can and skip what you’re not sure of. ${d.advisor_first ? `${adv} will` : 'Your advisor will'} use it to shape ideas that fit you.`}</p>
     ${d.note ? `<div class="note"><b>A note from ${adv}</b>${esc(d.note)}</div>` : ''}
   </div>
@@ -161,7 +161,7 @@ function renderStart(d) {
   app.innerHTML = `
   <div class="intro">
     <p class="kicker">${d.label ? esc(d.label) : 'Your next trip'}</p>
-    <h1>${d.first_name ? `${esc(d.first_name)}, tell` : 'Tell'} us about the trip you have in mind</h1>
+    <h1>${d.first_name ? `${esc(d.first_name)}, tell` : 'Tell'} us about the trip.</h1>
     <p>Start in your own words. Who is going, when, where, what you are hoping for, and anything that matters to you. We’ll then ask only what’s still missing. It takes about five minutes in all.</p>
     ${d.note ? `<div class="note"><b>A note from ${adv}</b>${esc(d.note)}</div>` : ''}
   </div>
